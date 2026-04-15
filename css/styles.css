@@ -1,0 +1,376 @@
+:root {
+	--bg-page: #ffffff;
+	--bg-accent: #f4f4fd;
+	--bg-dark: #2e2f42;
+	--bg-button: #4d5ae5;
+	--bg-button-hover: #404bbf;
+	--text-primary: #2e2f42;
+	--text-secondary: #434455;
+	--text-light: #ffffff;
+	--border-subtle: #e7e9fc;
+	--card-shadow:
+		0 1px 6px rgba(46, 47, 66, 0.08), 0 1px 1px rgba(46, 47, 66, 0.16),
+		0 2px 1px rgba(46, 47, 66, 0.08);
+}
+body.page-body {
+	margin: 0;
+	box-sizing: border-box;
+	font-family: 'Roboto', sans-serif;
+	background-color: var(--bg-page);
+	color: var(--text-secondary);
+	line-height: 1.5;
+}
+
+body.page-body *,
+body.page-body *::before,
+body.page-body *::after {
+	box-sizing: inherit;
+}
+
+.logo,
+.nav-link,
+.contact-link {
+	text-decoration: none;
+}
+
+.team-image,
+.portfolio-image {
+	display: block;
+	max-width: 100%;
+	height: auto;
+}
+
+.hero-button {
+	font: inherit;
+	cursor: pointer;
+}
+
+.nav-list,
+.contacts-list,
+.features-list,
+.team-list,
+.portfolio-list {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	display: flex;
+}
+
+.hero-title,
+.features-title,
+.section-title,
+.team-name,
+.portfolio-name,
+.team-role,
+.portfolio-category,
+.features-text,
+.footer-text {
+	margin: 0;
+}
+
+.container {
+	width: min(1158px, calc(100% - 32px));
+	margin: 0 auto;
+}
+
+.page-header {
+	border-bottom: 1px solid var(--border-subtle);
+	background-color: var(--bg-page);
+}
+
+.page-header .container {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	min-height: 72px;
+	gap: 24px;
+}
+
+.page-nav {
+	display: flex;
+	align-items: center;
+	gap: 76px;
+}
+
+.logo {
+	font-family: 'Raleway', sans-serif;
+	font-weight: 700;
+	font-size: 18px;
+	line-height: 1.17;
+	letter-spacing: 0.03em;
+	text-transform: uppercase;
+	color: var(--text-primary);
+}
+
+.logo-accent {
+	color: var(--bg-button);
+}
+
+.nav-list,
+.contacts-list {
+	gap: 40px;
+}
+
+.nav-link {
+	padding: 24px 0;
+	color: var(--text-primary);
+	line-height: 1.5;
+}
+
+.nav-link,
+.contact-link {
+	display: inline-block;
+	font-size: 16px;
+	font-weight: 500;
+	letter-spacing: 0.02em;
+}
+
+.nav-link:hover,
+.nav-link:focus,
+.contact-link:hover,
+.contact-link:focus {
+	color: var(--bg-button-hover);
+}
+
+.contact-link {
+	color: var(--text-secondary);
+	line-height: 1.5;
+}
+
+.page-address {
+	font-style: normal;
+}
+
+.hero {
+	padding: 188px 0;
+	background-color: var(--bg-dark);
+	background-image:
+		linear-gradient(rgba(46, 47, 66, 0.7), rgba(46, 47, 66, 0.7)),
+		var(--bg-dark);
+	text-align: center;
+}
+
+.hero-title {
+	max-width: 496px;
+	margin: 0 auto 48px;
+	font-size: 56px;
+	font-weight: 700;
+	line-height: 1.07;
+	letter-spacing: 0.02em;
+	color: var(--text-light);
+}
+
+.hero-button {
+	min-width: 169px;
+	padding: 16px 32px;
+	border: none;
+	border-radius: 4px;
+	background-color: var(--bg-button);
+	color: var(--text-light);
+	font-size: 16px;
+	font-weight: 500;
+	line-height: 1.5;
+	letter-spacing: 0.04em;
+	box-shadow: var(--card-shadow);
+	transition: background-color 0.2s ease;
+}
+
+.hero-button:hover,
+.hero-button:focus {
+	background-color: var(--bg-button-hover);
+}
+
+.section {
+	padding: 120px 0;
+}
+
+.features {
+	background-color: var(--bg-page);
+}
+
+.features-list {
+	gap: 24px;
+}
+
+.features-item {
+	flex: 1 1 calc((100% - 72px) / 4);
+}
+
+.features-list > li {
+	flex: 1 1 calc((100% - 72px) / 4);
+}
+
+.features-list,
+.team-list,
+.portfolio-list {
+	justify-content: space-between;
+}
+
+.features-title {
+	margin-bottom: 8px;
+	font-size: 20px;
+	font-weight: 500;
+	line-height: 1.2;
+	letter-spacing: 0.02em;
+	color: var(--text-primary);
+}
+
+.section-title {
+	margin-bottom: 72px;
+	font-size: 36px;
+	font-weight: 700;
+	line-height: 1.11;
+	letter-spacing: 0.02em;
+	text-align: center;
+	color: var(--text-primary);
+}
+
+.team {
+	background-color: var(--bg-accent);
+}
+
+.team-list,
+.portfolio-list {
+	flex-wrap: wrap;
+	gap: 24px;
+}
+
+.team-card,
+.portfolio-card {
+	background-color: var(--bg-page);
+}
+
+.team-card {
+	flex: 1 1 calc((100% - 72px) / 4);
+	border-radius: 0 0 4px 4px;
+	box-shadow: var(--card-shadow);
+	text-align: center;
+}
+
+.team-card-content {
+	padding: 32px 0;
+}
+
+.team-name,
+.portfolio-name {
+	margin-bottom: 8px;
+	font-size: 20px;
+	font-weight: 500;
+	line-height: 1.2;
+	letter-spacing: 0.02em;
+	color: var(--text-primary);
+}
+
+.team-role,
+.portfolio-category,
+.features-text {
+	font-size: 16px;
+	letter-spacing: 0.02em;
+	color: var(--text-secondary);
+	line-height: 1.5;
+}
+
+.portfolio-card {
+	flex: 1 1 calc((100% - 48px) / 3);
+	border: 1px solid var(--border-subtle);
+	border-top: none;
+	overflow: hidden;
+}
+
+.portfolio-image {
+	width: 100%;
+	object-fit: cover;
+}
+
+.portfolio-card-content {
+	padding: 32px 16px;
+}
+
+.page-footer {
+	padding: 100px 0;
+	background-color: var(--bg-dark);
+}
+
+.page-footer .logo {
+	display: inline-block;
+	margin-bottom: 16px;
+	color: var(--text-light);
+}
+
+.page-footer .logo-accent {
+	color: var(--bg-button);
+}
+
+.footer-text {
+	max-width: 264px;
+	color: #f4f4fd;
+	line-height: 1.5;
+}
+
+@media (min-width: 768px) {
+	.features-list {
+		flex-wrap: wrap;
+	}
+
+	.features-list > li {
+		flex-basis: calc((100% - 24px) / 2);
+	}
+
+	.portfolio-list > li {
+		flex-basis: calc((100% - 24px) / 2);
+	}
+}
+
+@media (min-width: 1158px) {
+	.features-list > li {
+		flex-basis: calc((100% - 72px) / 4);
+	}
+
+	.portfolio-list > li {
+		flex-basis: calc((100% - 48px) / 3);
+	}
+}
+
+@media (max-width: 767px) {
+	.page-header .container,
+	.page-nav,
+	.nav-list,
+	.contacts-list,
+	.features-list,
+	.team-list,
+	.portfolio-list {
+		flex-direction: column;
+	}
+
+	.page-header .container {
+		padding: 16px 0;
+	}
+
+	.nav-link,
+	.contact-link {
+		padding: 0;
+	}
+
+	.hero {
+		padding: 120px 0;
+	}
+
+	.hero-title {
+		font-size: 36px;
+	}
+
+	.features-item,
+	.team-card,
+	.portfolio-card {
+		flex-basis: 100%;
+	}
+
+	.features-list > li,
+	.portfolio-list > li {
+		flex-basis: 100%;
+	}
+
+	.section {
+		padding: 80px 0;
+	}
+}
